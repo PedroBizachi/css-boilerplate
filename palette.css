@@ -1,13 +1,22 @@
 /*
-* TODO: Implement auto switch with media query 
+* TODO: Implement auto switch with media query or data-theme
+* TODO: Add default box-shadow var`s
+* TODO: Change hsl to oklch
 */
-/* Default theme: dark */
 :root {
+  /* Default theme: Dark */
   --bg-dark: hsl(0 0% 0%);
   --bg: hsl(0 0% 5%);
   --bg-light: hsl(0 0% 10%);
   --text: hsl(0 0% 95%);
   --text-muted: hsl(0 0% 70%);
+
+  /* Another colors styles */
+  --border: hsl(0, 0%, 30%);
+  --gradient: linear-gradient(0deg, var(--bg) 95%, var(--bg-light));
+  --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
+  --highlight: hsl(0, 0%, 60%);
+  --border-card: solid 1px var(--border);
 }
 body.light {
   --bg-dark: hsl(0 0% 90%);
@@ -15,6 +24,13 @@ body.light {
   --bg-light: hsl(0 0% 100%);
   --text: hsl(0 0% 5%);
   --text-muted: hsl(0 0% 30%);
+
+  /* Another colors styles */
+  --border: hsl(0, 0%, 30%);
+  --gradient: linear-gradient(0deg, var(--bg) 95%, var(--bg-light));
+  --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
+  --highlight: hsl(0, 0%, 60%);
+  --border-card: solid 1px var(--bg);
 }
 /* <script> tag to be put on html to toggle theme with a button:
 
@@ -25,3 +41,5 @@ body.light {
 </script>
 
 */
+
+/* Credits to Sajid from https://github.com/whosajid */
