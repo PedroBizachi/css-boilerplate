@@ -1,0 +1,27 @@
+/*
+* TODO: Implement auto switch with media query 
+*/
+/* Default theme: dark */
+:root {
+  --bg-dark: hsl(0 0% 0%);
+  --bg: hsl(0 0% 5%);
+  --bg-light: hsl(0 0% 10%);
+  --text: hsl(0 0% 95%);
+  --text-muted: hsl(0 0% 70%);
+}
+body.light {
+  --bg-dark: hsl(0 0% 90%);
+  --bg: hsl(0 0% 95%);
+  --bg-light: hsl(0 0% 100%);
+  --text: hsl(0 0% 5%);
+  --text-muted: hsl(0 0% 30%);
+}
+/* <script> tag to be put on html to toggle theme with a button:
+
+<script>
+  function toggle() {
+    document.body.classList.toggle("light");
+  };
+</script>
+
+*/
